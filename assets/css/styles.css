@@ -1,0 +1,48 @@
+.mas:hover {
+  color: var(--bs-form-valid-border-color);
+}
+
+.mas {
+  color: white;
+}
+
+.plan:hover {
+  color: var(--bs-success);
+}
+
+.plan {
+  color: var(--bs-body-bg);
+}
+
+.nov:hover {
+  color: var(--bs-success);
+}
+
+.nov {
+  color: white;
+}
+
+.est:hover {
+  color: var(--bs-success);
+}
+
+.est {
+  color: white;
+}
+
+.rec:hover {
+  color: var(--bs-success);
+}
+
+.rec {
+  color: white;
+}
+
+.cyp:hover {
+  color: var(--bs-success);
+}
+
+.cyp {
+  color: white;
+}
+
